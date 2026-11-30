@@ -4,10 +4,12 @@ Tarayıcıda çalışan, açık dünya tarzı 2D şehir oyunu. Kurulum gerekmez:
 
 ## Kontroller (klavye)
 - **WASD / Ok tuşları:** yürü / sür
-- **E:** arabaya bin / in
-- **Boşluk:** el freni (drift)
-- **Fare / F:** ateş et / yumruk at
+- **F veya E:** arabaya bin / in
+- **Fare tıkı veya J:** ateş et / yumruk at
 - **Q:** silah değiştir
+- **Boşluk:** el freni (drift)
+- **Shift:** koş · **H:** korna
+- **N:** müzik aç/kapa · **M:** ses aç/kapa
 
 Telefonda ekrandaki joystick ve butonlarla oynanır.
 
